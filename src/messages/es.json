@@ -893,8 +893,12 @@
     "imageRights": "Derechos de imagen: todas las fotografías mostradas en este sitio web son propiedad y derechos de autor de sus respectivos fotógrafos."
   },
   "privacy": {
+    "hotelTitle": "Reservas de hotel en Trip.com y privacidad",
+    "hotelPrivacy": "El enlace del hotel te lleva a Trip.com Hong Kong e incluye identificadores de afiliación. Trip.com puede recibir tu dirección IP y datos del dispositivo y del navegador, y usar cookies para atribuir una reserva a ese enlace. Podemos recibir una comisión. Las preferencias de cookies de esta guía no controlan las cookies de Trip.com.",
+    "hotelPayment": "Trip.com o el hotel gestiona el pago. Esta guía no cobra el alojamiento. Antes de reservar, revisa las condiciones de pago, cancelación y reembolso de tu tarifa. Para cancelar, sigue las instrucciones de tu confirmación y contacta con Trip.com o con el hotel.",
+    "hotelPolicy": "Consultar la política de privacidad oficial de Trip.com",
     "title": "Política de privacidad",
-    "lastUpdated": "Última actualización: junio 2026",
+    "lastUpdated": "Última actualización: diciembre de 2026",
     "sections": [
       {
         "heading": "1. Información que recopilamos",
@@ -906,7 +910,7 @@
       },
       {
         "heading": "3. Servicios de terceros",
-        "content": "Nuestro sitio web puede utilizar servicios de terceros, como Google Maps (para mapas integrados y datos de ubicación) y Google Analytics (para análisis de tráfico). Estos servicios tienen sus propias políticas de privacidad."
+        "content": "Nuestro sitio web puede utilizar servicios de terceros, como Google Maps (para mapas integrados y datos de ubicación) y Google Analytics (para análisis de tráfico). Estos servicios tienen sus propias políticas de privacidad. Esta guía no solicita datos meteorológicos automáticamente. Al abrir un enlace oficial, el sitio del SMN/CONAGUA puede recibir tu dirección IP y datos del navegador conforme a su propia política de privacidad."
       },
       {
         "heading": "4. Sus derechos",
@@ -916,7 +920,7 @@
   },
   "terms": {
     "title": "Términos de servicio",
-    "lastUpdated": "Última actualización: junio 2026",
+    "lastUpdated": "Última actualización: diciembre de 2026",
     "sections": [
       {
         "heading": "1. Aceptación de términos",
@@ -924,7 +928,7 @@
       },
       {
         "heading": "2. Uso del contenido",
-        "content": "Todo el contenido de este sitio web es solo para fines informativos. Somos un sitio web independiente de información turística de terceros, no afiliado con ningún atractivo turístico, agencia gubernamental u operador comercial."
+        "content": "Todo el contenido de este sitio web es solo para fines informativos. Esta guía turística independiente no representa a ninguna atracción, autoridad pública u operador comercial. Podemos recibir una comisión por reservas hechas mediante enlaces de afiliación."
       },
       {
         "heading": "3. Precisión de la información",
@@ -1139,72 +1143,16 @@
     ]
   },
   "weather": {
-    "title": "Clima en vivo y pronóstico de 7 días en Guanajuato",
-    "subtitle": "Condiciones actuales junto al Monumento Al Pipila en el Cerro de San Miguel — la plaza del mirador se encuentra a unos 2,050 m sobre el nivel del mar; lleva una prenda ligera para las tardes con brisa.",
-    "today": "Hoy",
-    "feelsLike": "Sensación",
-    "humidity": "Humedad",
-    "wind": "Viento",
-    "precipitation": "Precip.",
-    "chanceRain": "Prob. de lluvia",
-    "condition": {
-      "clear": "Cielo despejado",
-      "mainlyClear": "Mayormente despejado",
-      "partlyCloudy": "Parcialmente nublado",
-      "overcast": "Nublado",
-      "rain": "Lluvia",
-      "thunderstorm": "Tormenta"
-    },
-    "loading": "Cargando el clima…",
-    "unavailable": "El reporte del clima en vivo no está disponible por el momento. Inténtalo de nuevo en unos instantes.",
-    "retry": "Reintentar",
-    "uvIndex": "Índice UV",
-    "uvLevels": {
-      "low": "Bajo",
-      "moderate": "Moderado",
-      "high": "Alto",
-      "veryHigh": "Muy alto",
-      "extreme": "Extremo"
-    },
-    "smart": {
-      "title": "Consejos para tu visita",
-      "subtitle": "Generados con el pronóstico en vivo: cada consejo solo aparece cuando importa para ese día.",
-      "forDay": "Consejos para {date}",
-      "riskTitle": "Aviso de seguridad",
-      "outfit": "Qué ponerte",
-      "activity": "Qué hacer",
-      "gear": "Qué llevar",
-      "noRisk": "Por ahora no hay riesgos meteorológicos importantes: disfruta la visita.",
-      "forecastTitle": "Próximos 7 días: toca un día para ver sus consejos",
-      "tokens": {
-        "fit_mild": "Clima templado y agradable: ropa cómoda de diario.",
-        "fit_warm": "Calor y sol: elige ropa ligera, holgada y de colores claros.",
-        "fit_cool": "Fresco a 2,050 m: lleva una capa de abrigo para la brisa de la plaza.",
-        "fit_swing": "Mucha diferencia térmica entre el día y la noche: vestirse por capas es lo más práctico.",
-        "fit_rainOuter": "Posible lluvia: una capa exterior impermeable sobre ropa de secado rápido.",
-        "fit_windy": "Ráfagas en la cima: un cortavientos o una capucha ajustada ayuda.",
-        "act_sunny": "Despejado y luminoso: ideal para recorrer la plaza del monumento y el centro histórico.",
-        "act_cloudy": "Luz suave y sin sol intenso: cómodo para caminar y fotografiar.",
-        "act_rainLight": "Lluvia ligera: el empedrado se vuelve resbaladizo; ve despacio en escalones y cuestas.",
-        "act_rainHeavy": "Lluvia fuerte: mejor posponer la subida; el funicular y los miradores estarán mojados. Primero los museos.",
-        "act_thunder": "Tormenta: evita zonas altas y miradores abiertos, aléjate de las barandillas metálicas y refúgiate en interiores.",
-        "act_wind": "Viento fuerte en el cerro: no te acerques a las barandillas; el funicular puede ir lento o detenerse.",
-        "act_fog": "Poca visibilidad: el panorama se verá brumoso y los caminos resbaladizos; ve con calma.",
-        "act_heat": "Calor fuerte a mediodía: planifica el exterior para primera hora de la mañana o el atardecer.",
-        "act_chill": "Despejado pero frío tras el atardecer: abrígate si te quedas a la vista nocturna.",
-        "act_pop": "Es probable que llueva más tarde: lleva un paraguas pequeño y ten un museo o una arcada como plan B.",
-        "gear_umbrella": "Paraguas plegable",
-        "gear_raincoat": "Impermeable o poncho (los paraguas largos luchan contra el viento aquí arriba)",
-        "gear_sunscreen": "Protector solar y sombrero",
-        "gear_sunglasses": "Lentes de sol",
-        "gear_water": "Botella de agua",
-        "gear_wind": "Sombrero o bufanda bien sujetos para la plaza ventosa",
-        "risk_thunder": "Riesgo de rayos: evita cimas expuestas, árboles aislados y barandillas metálicas hasta que pase la tormenta.",
-        "risk_heavy": "La lluvia intensa puede dejar fangosos y resbaladizos los caminos de la ladera: evita zonas bajas y rutas empinadas.",
-        "risk_wind": "Se reporta viento muy fuerte: mantente alejado del borde de la plaza y sujeta bien tus objetos.",
-        "risk_heat": "Calor muy intenso: limita el tiempo bajo el sol del mediodía y bebe agua con frecuencia."
-      }
-    }
+    "title": "Tiempo y avisos en Guanajuato",
+    "subtitle": "Antes de subir al Pípila, consulta el pronóstico municipal y los avisos recientes del Servicio Meteorológico Nacional (SMN/CONAGUA). Los enlaces oficiales están en español.",
+    "local": "Pronóstico municipal",
+    "localText": "Elige Guanajuato tanto en Estado como en Municipio. Revisa la temperatura, la lluvia y el viento para la subida y el regreso. En el mirador puede soplar más viento que en el centro.",
+    "localLink": "Ver pronóstico municipal",
+    "alerts": "Avisos para el mirador",
+    "alertsText": "Comprueba la fecha, la hora de emisión y la zona en los mapas de tormentas. Busca Guanajuato en el boletín general. Un aviso estatal puede referirse a otras zonas. Si hay riesgo de tormenta eléctrica, aplaza la subida y visita un museo.",
+    "stormLink": "Ver aviso de tormentas",
+    "bulletinLink": "Leer el boletín general",
+    "privacy": "Esta guía no solicita datos meteorológicos automáticamente. Al abrir un enlace oficial, el sitio del SMN/CONAGUA puede recibir tu dirección IP y datos del navegador conforme a su propia política de privacidad."
   },
   "seasons": {
     "title": "Visitar Guanajuato por temporada – estrategia anual",

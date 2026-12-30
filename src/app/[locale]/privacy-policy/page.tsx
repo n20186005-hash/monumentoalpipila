@@ -32,6 +32,11 @@ function PrivacyContent() {
   const ht = useTranslations('header');
   const locale = useLocale();
   const messages = useMessages() as any;
+  const tripPolicy = locale === 'zh'
+    ? 'https://hk.trip.com/contents/service-guideline/privacy-policy.html?curr=HKD&locale=zh-HK'
+    : locale === 'es'
+      ? 'https://es.trip.com/contents/service-guideline/privacy-policy.html'
+      : 'https://www.trip.com/contents/service-guideline/privacy-policy.html';
   const homeHref = `/${locale}`;
   const sections = (messages?.privacy?.sections || []) as Array<{ heading: string; content: string }>;
 
@@ -67,6 +72,16 @@ function PrivacyContent() {
               </p>
             </div>
           ))}
+          <section id="trip-booking" className="scroll-mt-8 space-y-3">
+            <h2 className="font-display text-xl font-semibold" style={{ color: 'var(--text-primary)' }}>
+              {t('hotelTitle')}
+            </h2>
+            <p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{t('hotelPrivacy')}</p>
+            <p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{t('hotelPayment')}</p>
+            <a href={tripPolicy} className="inline-flex min-h-12 items-center underline underline-offset-4 focus-visible:outline-2">
+              {t('hotelPolicy')}
+            </a>
+          </section>
         </div>
       </div>
     </div>

@@ -1,66 +1,5 @@
-/**
- * Cloudflare Worker —— 负责两件事：
- * 1. /api/weather：把 Open-Meteo 的实时/7 日预报缓存在边缘（10 分钟），
- *    前端无需直连第三方、更快更稳；
- * 2. 静态资源托管：以 Next.js 静态导出产物（out/）为文件源，
- *    并为 /es、/zh、/en 这类无扩展名语言路由补全为对应 .html 文件。
- */
-const WEATHER_PARAMS = new URLSearchParams({
-  latitude: '21.0145',
-  longitude: '-101.2544',
-  current: 'temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,precipitation',
-  daily: 'weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,uv_index_max,wind_speed_10m_max',
-  timezone: 'America/Mexico_City',
-  forecast_days: '7',
-});
-
-const WEATHER_UPSTREAM = `https://api.open-meteo.com/v1/forecast?${WEATHER_PARAMS.toString()}`;
-const WEATHER_CACHE_KEY = new Request('https://weather.monumentoalpipila.com/current-forecast');
-const WEATHER_CACHE_TTL = 600;
-
-const json = (body, status) =>
-  new Response(body, {
-    status,
-    headers: {
-      'Content-Type': 'application/json; charset=utf-8',
-      'Access-Control-Allow-Origin': '*',
-    },
-  });
-
-async function serveWeather(ctx) {
-  const cache = caches.default;
-  try {
-    const cached = await cache.match(WEATHER_CACHE_KEY);
-    if (cached) return cached;
-  } catch {
-    /* cache read failed -> continue upstream */
-  }
-
-  try {
-    const upstream = await fetch(WEATHER_UPSTREAM);
-    if (!upstream.ok) return json('{}', 502);
-    const text = await upstream.text();
-    const response = new Response(text, {
-      status: 200,
-      headers: {
-        'Content-Type': 'application/json; charset=utf-8',
-        'Access-Control-Allow-Origin': '*',
-        'Cache-Control': `public, max-age=${WEATHER_CACHE_TTL}`,
-      },
-    });
-    try {
-      ctx.waitUntil(cache.put(WEATHER_CACHE_KEY, response.clone()));
-    } catch {
-      /* best-effort caching */
-    }
-    return response;
-  } catch {
-    return json('{}', 503);
-  }
-}
-
 export default {
-  async fetch(request, env, ctx) {
+  async fetch(request, env) {
     const url = new URL(request.url);
 
     // 0) 规范域名与协议：生产环境下，非 www / http 一律 308 到 https://www.
@@ -72,9 +11,12 @@ export default {
       return Response.redirect(target, 308);
     }
 
-    // 1) 天气接口由 Worker 代取并缓存
+    // Retired weather proxy. Never contact a forecast provider.
     if (url.pathname === '/api/weather') {
-      return serveWeather(ctx);
+      const supported = request.method === 'GET' || request.method === 'HEAD';
+      const headers = new Headers({ 'Cache-Control': 'no-store' });
+      if (!supported) headers.set('Allow', 'GET, HEAD');
+      return new Response(null, { status: supported ? 410 : 405, headers });
     }
 
     // 2) 静态资源：先让 ASSETS 直接处理

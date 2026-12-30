@@ -12,8 +12,8 @@
   },
   "dependencies": {
     "@swc/helpers": "0.5.24",
-    "next": "^15.1.0",
-    "next-intl": "^4.1.0",
+    "next": "15.5.31",
+    "next-intl": "4.9.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
@@ -24,6 +24,16 @@
     "@types/react-dom": "^19.0.0",
     "tailwindcss": "^4.0.0",
     "typescript": "^5.7.0",
-    "wrangler": "^4.0.0"
+    "wrangler": "4.131.0"
+  },
+  "overrides": {
+    "postcss": "8.5.23",
+    "nanoid": "3.3.18",
+    "source-map-js": "1.2.2",
+    "sharp": "0.35.5",
+    "undici": "7.30.1",
+    "ws": "8.23.0",
+    "icu-minify": "4.9.2",
+    "semver": "7.8.6"
   }
 }

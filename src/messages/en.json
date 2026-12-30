@@ -893,8 +893,12 @@
     "imageRights": "Image rights: all photographs displayed on this website remain the property and copyright of their respective photographers."
   },
   "privacy": {
+    "hotelTitle": "Trip.com hotel bookings and privacy",
+    "hotelPrivacy": "The hotel link takes you to Trip.com Hong Kong and includes affiliate identifiers. Trip.com may receive your IP address, device and browser information and use cookies to attribute a booking to the referral. We may earn a commission. Your cookie settings on this guide do not control cookies on Trip.com.",
+    "hotelPayment": "Trip.com or the hotel handles payment. This guide does not collect hotel payments. Check the payment, cancellation and refund terms for your rate before booking. To cancel, follow the instructions in your confirmation and contact Trip.com or the hotel.",
+    "hotelPolicy": "Read the official Trip.com privacy policy",
     "title": "Privacy Policy",
-    "lastUpdated": "Last Updated: June 2026",
+    "lastUpdated": "Last Updated: December 2026",
     "sections": [
       {
         "heading": "1. Information We Collect",
@@ -906,7 +910,7 @@
       },
       {
         "heading": "3. Third-Party Services",
-        "content": "Our website may use third-party services such as Google Maps (for embedded maps and location data) and Google Analytics (for traffic analysis). These services have their own privacy policies."
+        "content": "Our website may use third-party services such as Google Maps (for embedded maps and location data) and Google Analytics (for traffic analysis). These services have their own privacy policies. This guide does not request weather data automatically. Opening an official link takes you to SMN/CONAGUA, which may receive your IP address and browser details under its own privacy policy."
       },
       {
         "heading": "4. Your Rights",
@@ -916,7 +920,7 @@
   },
   "terms": {
     "title": "Terms of Service",
-    "lastUpdated": "Last Updated: June 2026",
+    "lastUpdated": "Last Updated: December 2026",
     "sections": [
       {
         "heading": "1. Acceptance of Terms",
@@ -924,7 +928,7 @@
       },
       {
         "heading": "2. Use of Content",
-        "content": "All content on this website is for informational purposes only. We are an independent third-party travel information website, not affiliated with any tourist attractions, government agencies, or commercial operators."
+        "content": "All content on this website is for informational purposes only. This independent travel guide does not represent any attraction, government agency or commercial operator. We may earn a commission on bookings made through affiliate links."
       },
       {
         "heading": "3. Accuracy of Information",
@@ -1139,72 +1143,16 @@
     ]
   },
   "weather": {
-    "title": "Live Weather & 7-Day Forecast in Guanajuato",
-    "subtitle": "Current conditions near Monumento Al Pipila on Cerro de San Miguel — the view plaza sits about 2,050 m above sea level, so bring a layer for breezy sunsets.",
-    "today": "Today",
-    "feelsLike": "Feels like",
-    "humidity": "Humidity",
-    "wind": "Wind",
-    "precipitation": "Precip.",
-    "chanceRain": "Rain chance",
-    "condition": {
-      "clear": "Clear sky",
-      "mainlyClear": "Mostly clear",
-      "partlyCloudy": "Partly cloudy",
-      "overcast": "Cloudy",
-      "rain": "Rainy",
-      "thunderstorm": "Thunderstorm"
-    },
-    "loading": "Loading weather…",
-    "unavailable": "The live weather report is temporarily unavailable. Please try again shortly.",
-    "retry": "Try again",
-    "uvIndex": "UV index",
-    "uvLevels": {
-      "low": "Low",
-      "moderate": "Moderate",
-      "high": "High",
-      "veryHigh": "Very high",
-      "extreme": "Extreme"
-    },
-    "smart": {
-      "title": "Visit tips",
-      "subtitle": "Generated from the live forecast — each line only appears when it matters for today.",
-      "forDay": "Tips for {date}",
-      "riskTitle": "Safety reminder",
-      "outfit": "What to wear",
-      "activity": "What to do",
-      "gear": "What to pack",
-      "noRisk": "No significant weather risk right now — enjoy your visit.",
-      "forecastTitle": "Next 7 days — tap a day for its tips",
-      "tokens": {
-        "fit_mild": "Mild and pleasant — regular comfortable clothing.",
-        "fit_warm": "Hot and sunny — light, loose, light-coloured layers.",
-        "fit_cool": "Cool at 2,050 m — bring a warm layer for the plaza breeze.",
-        "fit_swing": "Big temperature swing between day and night — layers are the smartest choice.",
-        "fit_rainOuter": "Rain possible — a water-resistant outer layer over quick-dry clothing.",
-        "fit_windy": "Gusty at the top — a windbreaker or close-fitting hood helps.",
-        "act_sunny": "Clear and bright — great for exploring the monument plaza and the historic centre.",
-        "act_cloudy": "Soft, even light without harsh sun — comfortable for a long walk and photography.",
-        "act_rainLight": "Light rain — cobblestones turn slippery, so slow down on steps and slopes.",
-        "act_rainHeavy": "Heavy rain — postpone the uphill walk; the funicular and viewpoints will be wet and windy. Museums first.",
-        "act_thunder": "Thunderstorm — stay off high ground and open viewpoints, keep away from metal railings and shelter indoors.",
-        "act_wind": "Strong wind on the hill — keep clear of railings; the funicular may slow or stop.",
-        "act_fog": "Low visibility — the panorama will be hazy and the paths slippery; take it slow.",
-        "act_heat": "Strong midday heat — plan outdoor time for early morning or late afternoon.",
-        "act_chill": "Clear but cold after sunset — wrap up warm if you stay for the night view.",
-        "act_pop": "Rain is likely later — take a small umbrella and keep a museum or arcade as plan B.",
-        "gear_umbrella": "Folding umbrella",
-        "gear_raincoat": "Rain jacket or poncho (long umbrellas fight the wind up here)",
-        "gear_sunscreen": "Sunscreen and a sun hat",
-        "gear_sunglasses": "Sunglasses",
-        "gear_water": "Water bottle",
-        "gear_wind": "Secure hat or scarf for the gusty plaza",
-        "risk_thunder": "Lightning risk: avoid exposed hilltops, lone trees and metal railings until the storm passes.",
-        "risk_heavy": "Heavy rain can make hillside paths muddy and slippery — avoid low areas and steep routes.",
-        "risk_wind": "Very strong wind reported: stay back from the plaza edge and hold onto loose items.",
-        "risk_heat": "Very hot conditions — limit time in the midday sun and drink plenty of water."
-      }
-    }
+    "title": "Guanajuato weather and alerts",
+    "subtitle": "Before heading up to El Pípila, check the municipal forecast and the latest bulletins from Mexico’s national weather service (SMN/CONAGUA). The official pages are in Spanish.",
+    "local": "Guanajuato forecast",
+    "localText": "Choose Guanajuato for both state (Estado) and municipality (Municipio). Check temperature, rain and wind for the climb and the return. The hilltop can be windier than the centre.",
+    "localLink": "Open municipal forecast",
+    "alerts": "Hilltop weather alerts",
+    "alertsText": "Check the date, issue time and area on the storm maps. Search the general bulletin for Guanajuato. Statewide notices may cover areas outside the city. If thunderstorms threaten, postpone the climb and visit a museum instead.",
+    "stormLink": "Check storm alerts",
+    "bulletinLink": "Read the general bulletin",
+    "privacy": "This guide does not request weather data automatically. Opening an official link takes you to SMN/CONAGUA, which may receive your IP address and browser details under its own privacy policy."
   },
   "seasons": {
     "title": "Visiting Guanajuato by Season – Year-Round Strategy",

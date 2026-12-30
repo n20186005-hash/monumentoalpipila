@@ -39,6 +39,36 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
+  // Do not serve cached forecasts to older pages.
+  if (url.pathname === '/api/weather') {
+    event.respondWith(new Response(null, { status: 410, headers: { 'Cache-Control': 'no-store' } }));
+    return;
+  }
+
+  // Keep map and legal pages out of the generic cache and home fallback.
+  const fresh = /^\/(zh|en|es)\/(?:guanajuato-travel-map|privacy-policy|terms-of-service)(?:\/|\.html|\/index\.html)?$/.exec(url.pathname);
+  if (fresh) {
+    const lang = fresh[1];
+    event.respondWith(
+      fetch(request, { cache: 'no-store' }).catch(() => {
+        const offline = {
+          zh: '暂时无法加载此页面，请检查网络连接后重试。',
+          en: 'This page is unavailable. Check your connection and try again.',
+          es: 'Esta página no está disponible. Comprueba tu conexión y vuelve a intentarlo.',
+        };
+        return new Response(offline[lang], {
+          status: 503,
+          headers: {
+            'Cache-Control': 'no-store',
+            'Content-Type': 'text/plain; charset=utf-8',
+            'Content-Language': lang,
+          },
+        });
+      })
+    );
+    return;
+  }
+
   // 页面导航：网络优先，离线时回退到缓存
   if (request.mode === 'navigate') {
     event.respondWith(

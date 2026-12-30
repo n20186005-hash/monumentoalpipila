@@ -27,6 +27,9 @@ export default function GuideDirectory() {
     <section className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
       <div className="mb-5 flex flex-wrap items-baseline justify-between gap-3">
         <h2 className="font-display text-3xl">{t('guides')}</h2>
+        <a className="inline-flex min-h-12 items-center text-sm text-[var(--accent)] underline underline-offset-4 focus-visible:outline-2" href={`/${locale}/guanajuato-travel-map`}>
+          {locale === 'zh' ? '瓜纳华托地图 · 五条主题路线' : locale === 'es' ? 'Mapa de Guanajuato · 5 rutas' : 'Guanajuato map · 5 routes'} →
+        </a>
         <a id="sources" className="scroll-mt-24 text-sm text-[var(--accent)] hover:underline" href={`/${locale}/sources`}>{sources('title')} →</a>
       </div>
       <div className="grid items-start gap-3 sm:grid-cols-2">
